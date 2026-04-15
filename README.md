@@ -1,5 +1,7 @@
 HR Analytics & Automation using Python
+
 Project Overview
+
 This project is a Python-based HR Analytics and Automation system. It demonstrates how data analysis and basic automation can improve HR decision-making and streamline repetitive tasks.
 The project focuses on key HR functionalities such as:
 Resume screening
@@ -9,10 +11,12 @@ Automated email generation
 HR dashboard insights
 
 Features
+
  Resume Screening
 Filters and analyzes resumes based on predefined criteria
 Helps shortlist candidates efficiently
-📉 Employee Attrition Analysis
+
+ Employee Attrition Analysis
 Identifies patterns behind employee turnover
 Helps HR teams make data-driven retention strategies
  HR Dashboard Summary
@@ -31,7 +35,7 @@ Pandas – Data manipulation & analysis
 NumPy – Numerical computations
 Matplotlib / Seaborn – Data visualization
 
-🧰 Tools & Platforms
+ Tools & Platforms
 Python (Pandas, NumPy) – For data analysis and processing
 Matplotlib / Seaborn – For data visualization
 Google Colab (optional) – For running the project in the cloud
@@ -80,5 +84,4 @@ This project is for educational purposes and is open-source.
 
  Author
 Harshita
-Passionate about Data Analytics & HR Tech
-Exploring AI-driven automation solutions
+
